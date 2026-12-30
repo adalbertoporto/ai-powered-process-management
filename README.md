@@ -1,51 +1,79 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
+# AI-Powered Process Management
 
-## 🚀 Introdução
+**A Practical Guide to Business Process Improvement with Generative AI**
 
-> Woooow! Look at this 👀
+By **Adalberto Porto** · First edition, December 2026 · 24 pages · English
 
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
+[Read the complete ebook (PDF)](ebook/AI-Powered-Process-Management.pdf)
 
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
+<img src="images/cover.png" alt="AI-Powered Process Management ebook cover" width="340">
 
-### Objetivos
+## Description
 
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
+This portfolio project explores how generative AI can support business process management, continuous improvement, performance analysis, governance, risk and compliance.
 
-### Template
+The ebook combines process discovery, SIPOC, as-is and to-be workflows, root-cause analysis, KPI design, human oversight and a practical access-request case study. Its goal is to illustrate a disciplined, evidence-based approach to AI-assisted process improvement rather than delegate business accountability to a model.
 
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+## Technologies Used
 
-## 📒 Descrição
-Breve descrição do seu projeto
+| Tool | Application |
+| --- | --- |
+| ChatGPT | Content development, prompt design, examples and editorial review |
+| Public web research | Verification of foundational references |
+| Python and ReportLab | PDF layout and original vector diagrams |
+| Poppler and PyMuPDF | PDF rendering, text verification and diagram exports |
+| GitHub | Project documentation and version control |
 
-## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+## Creation Process
 
-## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+1. Define the topic, intended audience and editorial structure.
+2. Develop English-language content, prompts and a fictional use case.
+3. Verify key concepts using authoritative public references.
+4. Design diagrams, tables, visual identity and page layout.
+5. Review and validate the content, simulated calculations and visuals.
+6. Apply author feedback and approve the final edition.
 
-## 🚀 Resultados
-Apresente os resultados do seu projeto
+See the [creation workflow](docs/creation-workflow.md) and [prompt documentation](prompts/prompt-log.md) for details.
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
-```
+## Results
 
-### Exemplos e Insigths
+The completed 24-page ebook covers:
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
+- Process discovery, SIPOC and mapping
+- Process analysis, Five Whys and improvement design
+- KPI definitions, performance monitoring and dashboards
+- AI governance, risk, compliance and evidence traceability
+- A fictional access-request improvement case with simulated pilot metrics
+- Responsible use of AI and further reading
 
-## Links Interessantes
+[Open the ebook](ebook/AI-Powered-Process-Management.pdf) · [View the editable content](docs/AI-Powered-Process-Management-Source.md)
 
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
+### Example: process improvement case
 
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+![SIPOC example with three stages](images/sipoc.png)
+
+**Illustrative future-state workflow**
+
+![Controlled AI-assisted future-state workflow](images/to-be-workflow.png)
+
+The case, numbers and outcomes are hypothetical educational examples. No real-world deployment or measured business impact is claimed; no confidential employer information is included.
+
+## Reflection
+
+The project demonstrates how AI-assisted drafting and visualization can complement established process-management methods. It emphasizes the importance of precise problem definition, traceable evidence, human validation, controlled decision-making and accurate reporting of limitations.
+
+## References
+
+The ebook references public material from ASQ, OMG, ISO and NIST. [See the reference list](docs/references.md).
+
+## Project Context
+
+Developed for the Digital Innovation One (DIO) challenge **Natural ou Fake Natty? Como Vencer na Era das IAs Generativas!**
+
+Original challenge repository: [digitalinnovationone/lab-natty-or-not](https://github.com/digitalinnovationone/lab-natty-or-not).
+
+## Author
+
+**Adalberto Porto** — Business Process Management, Continuous Improvement, Governance and AI & Analytics.
+
+AI-assisted content and design were reviewed and approved by the author. The ebook is an independent educational publication; this portfolio project does not claim formal certification or compliance with any standard.
